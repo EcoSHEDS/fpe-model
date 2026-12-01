@@ -17,7 +17,7 @@ do
     echo "${STATION_ID} | ${UUID}"
 
     ANNOTATIONS_S3="s3://usgs-chs-conte-prod-fpe-storage/models/${UUID}/annotations.csv"
-    ANNOTATIONS_FILE="${DIRECTORY}/${STATION_ID}/models/${MODEL_CODE}/input/annotations.csv"
+    ANNOTATIONS_FILE="${DIRECTORY}/${STATION_ID}/models/${MODEL_CODE}/input/pairs.csv"
     aws s3 cp ${ANNOTATIONS_FILE} ${ANNOTATIONS_S3}
 
     IMAGES_S3="s3://usgs-chs-conte-prod-fpe-storage/models/${UUID}/images.csv"
